@@ -32,4 +32,4 @@ int main()
     std::cout << "Vehicle color: " << vehicle2->getColor() << std::endl;
     std::cout << "Number of wheels: " << vehicle2->getNrWheels() << std::endl;
     return 0;
-}git 
+}
